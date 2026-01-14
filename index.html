@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar">
+  <div class="logo">TODO</div>
+  <ul class="nav-links">
+    <li class="active" onclick="setFilter('all', this)">All</li>
+    <li onclick="setFilter('completed', this)">Completed</li>
+    <li onclick="setFilter('incomplete', this)">Incomplete</li>
+    <li onclick="setFilter('pending', this)">Pending</li>
+  </ul>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+  <h1>Todo Task Manager</h1>
+
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

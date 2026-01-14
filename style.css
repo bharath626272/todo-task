@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #162042e7;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.nav-links li:hover {
+  background: #1f2937;
+}
+
+.nav-links .active {
+  background: #2563eb;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  background: rgb(238, 222, 222);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #141a1bc2;
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-box button {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* TASK LIST */
+#taskList {
+  list-style: none;
+}
+
+.task {
+  background: #f1f5f9;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.completed {
+  color: green;
+}
+
+.task.incomplete {
+  color: red;
+}
+
+.task.pending {
+  color: black;
+}
+
+/* CHECKBOXES */
+.checks {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+}
